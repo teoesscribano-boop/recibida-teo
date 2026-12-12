@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Te invito a mi recibida — Teo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #00022E;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #00022E;
+      overflow-x: hidden;
+    }
+    .font-display {
+      font-family: 'Archivo Black', sans-serif;
+      font-style: italic;
+      letter-spacing: -0.02em;
+    }
+    .sticker-shadow {
+      filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.45));
+    }
+    .card-shadow {
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative">
+
+  <main class="w-full max-w-[1040px] relative my-6">
+
+    <!-- FOTO 1: Gorro de bufón (Arriba a la izquierda, asomando sobre el título) -->
+    <img
+      src="./fotos/foto1.png"
+      alt="Teo de chico con gorro de bufón"
+      data-remove-white="true"
+      class="sticker-shadow pointer-events-none select-none w-28 sm:w-36 md:w-44 h-auto object-contain z-20
+             mx-auto -mb-6 md:mx-0 md:mb-0 md:absolute md:-top-16 md:-left-10"
+    />
+
+    <!-- FOTO 3: Gorra blanca y balde azul (A la derecha del título principal) -->
+    <img
+      src="./fotos/foto3.png"
+      alt="Teo de chico con balde azul"
+      data-remove-white="true"
+      class="sticker-shadow pointer-events-none select-none hidden md:block w-36 lg:w-44 h-auto object-contain z-20
+             md:absolute md:-top-12 md:right-4 lg:right-8"
+    />
+
+    <!-- FOTO 2: Buzo con pelota de fútbol (Abajo a la izquierda, debajo de "y esto no termina acá...") -->
+    <img
+      src="./fotos/foto2.png"
+      alt="Teo de chico dormido"
+      data-remove-white="true"
+      class="sticker-shadow pointer-events-none select-none hidden md:block w-36 lg:w-44 h-auto object-contain z-20
+             md:absolute md:-bottom-14 md:-left-12"
+    />
+
+    <!-- FOTO 4: Con perro de peluche (Borde derecho entre info y "¿Venís el 17?") -->
+    <img
+      src="./fotos/foto4.png"
+      alt="Teo de chico con peluche"
+      data-remove-white="true"
+      class="sticker-shadow pointer-events-none select-none hidden md:block w-40 lg:w-48 h-auto object-contain z-20
+             md:absolute md:top-[44%] md:-right-14"
+    />
+
+    <!-- BLOQUE SUPERIOR: Título principal -->
+    <section class="bg-[#F8F9FC] rounded-[28px] card-shadow px-6 py-9 sm:px-12 sm:py-11 text-center relative z-10 mb-5 md:pr-32">
+      <h1 class="font-display text-[#00022E] text-4xl sm:text-5xl md:text-[56px] leading-[1.02] uppercase">
+        Te invito a mi<br class="hidden sm:inline" /> recibida
+      </h1>
+    </section>
+
+    <!-- BLOQUE INFERIOR: 2 Columnas -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-5 relative z-10">
+
+      <!-- COLUMNA IZQUIERDA (7 de 12): Cuadrantes de información + Botones -->
+      <section class="md:col-span-7 bg-[#F8F9FC] rounded-[28px] card-shadow p-6 sm:p-8 flex flex-col justify-between">
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-7">
+          
+          <!-- Cuadrante 1: Cuándo -->
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-[#00022E]/10 text-[#00022E] flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="3" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+            </div>
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Cuándo</span>
+              <p class="text-lg sm:text-xl font-extrabold text-[#00022E] leading-tight mt-0.5">
+                Jueves 17/12
+              </p>
+            </div>
+          </div>
+
+          <!-- Cuadrante 2: Horario -->
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-[#00022E]/10 text-[#00022E] flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Horario</span>
+              <p class="text-lg sm:text-xl font-extrabold text-[#00022E] leading-tight mt-0.5">
+                16:30 h
+              </p>
+            </div>
+          </div>
+
+          <!-- Cuadrante 3: Y esto no termina acá... -->
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-[#00022E]/10 text-[#00022E] flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3" />
+              </svg>
+            </div>
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Y esto no termina acá...</span>
+              <p class="text-lg sm:text-xl font-extrabold text-[#00022E] leading-tight mt-0.5">
+                18:00h
+              </p>
+              <p class="text-xs font-semibold text-slate-600 mt-1 leading-snug">
+                te espero para tomar algo y seguir festejando en...
+              </p>
+            </div>
+          </div>
+
+          <!-- Cuadrante 4: Dónde -->
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-[#00022E]/10 text-[#00022E] flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </div>
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Dónde</span>
+              <p class="text-lg sm:text-xl font-extrabold text-[#00022E] leading-tight mt-0.5">
+                Lima 757, UADE
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Botones de ubicación -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8 pt-6 border-t border-slate-200/80">
+          <a
+            href="https://www.google.com/maps/dir//UADE,+Lima+757,+C1073+Cdad.+Aut%C3%B3noma+de+Buenos+Aires/@-34.7538432,-58.4059233,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x95bccaba6ac89b35:0x1a2dc24cbca665a7!2m2!1d-58.3819186!2d-34.617048?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-full border-2 border-[#00022E] text-[#00022E] font-extrabold text-xs sm:text-sm text-center hover:bg-[#00022E] hover:text-white transition-colors"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span>Cómo llegar a la huevada</span>
+          </a>
+
+          <a
+            href="https://maps.app.goo.gl/HRTQFAXPGbj8ytiK6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-full bg-[#00022E] border-2 border-[#00022E] text-white font-extrabold text-xs sm:text-sm text-center hover:bg-[#0d125c] hover:border-[#0d125c] transition-colors"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span>Cómo llegar al post huevada</span>
+          </a>
+        </div>
+
+      </section>
+
+      <!-- COLUMNA DERECHA (5 de 12): Pill superior + Confirmación "¿Venis el 17?" -->
+      <div class="md:col-span-5 flex flex-col gap-5">
+        
+        <!-- Cuadrante rectangular / Pill -->
+        <div class="bg-[#F8F9FC] rounded-[24px] card-shadow p-3.5">
+          <div class="bg-[#00022E] text-white rounded-2xl px-4 py-3.5 flex items-center justify-center gap-2.5 text-center">
+            <svg class="w-5 h-5 shrink-0 text-amber-300" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 8v4M12 16h.01" />
+            </svg>
+            <span class="font-extrabold text-sm sm:text-[15px] leading-snug">
+              ¡Prohibido no tirarle algo al Licenciado!
+            </span>
+          </div>
+        </div>
+
+        <!-- Cuadrante esquina inferior derecha: "¿Venis el 17?" -->
+        <section class="bg-[#F8F9FC] rounded-[28px] card-shadow p-6 sm:p-7 flex-1 flex flex-col justify-between">
+          <div>
+            <h2 class="font-display text-[#00022E] text-3xl sm:text-[34px] uppercase leading-none mb-5">
+              ¿Venis el 17?
+            </h2>
+
+            <form id="rsvp-form" class="space-y-4">
+              <div>
+                <label for="guest-name" class="block text-xs font-bold text-slate-600 mb-1.5">
+                  Nombre y apellido
+                </label>
+                <input
+                  id="guest-name"
+                  type="text"
+                  required
+                  placeholder="Tu nombre..."
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-[#00022E] font-medium text-sm focus:outline-none focus:border-[#00022E] focus:ring-2 focus:ring-[#00022E]/20 transition"
+                />
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-3.5 px-5 rounded-full bg-[#00022E] text-white font-extrabold text-sm tracking-wide hover:bg-[#0d125c] active:scale-[0.99] transition shadow-md cursor-pointer"
+              >
+                Confirmar
+              </button>
+            </form>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+
+    <!-- Tira de fotos en versión celular (para que también se vean las
